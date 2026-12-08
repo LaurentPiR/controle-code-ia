@@ -23,10 +23,12 @@ def factorielle(n):
     Gère les entiers négatifs et valide le type.
     """
     if isinstance(n, bool):
-        raise ValueError("L'argument ne doit pas être un booléen.")
+        # CORRECTION : Utilisation de TypeError au lieu de ValueError pour un type invalide
+        raise TypeError("L'argument ne doit pas être un booléen.")
 
     if not isinstance(n, int):
-        raise ValueError("L'argument doit être un entier.")
+        # CORRECTION : Utilisation de TypeError au lieu de ValueError pour un type invalide
+        raise TypeError("L'argument doit être un entier.")
 
     if n < 0:
         raise ValueError(
