@@ -37,6 +37,6 @@ class TestFactorielle:
         with pytest.raises(ValueError):
             factorielle(-1)
 
-    def test_flottant_leve_valueerror(self):
-        with pytest.raises(ValueError):
+    def test_flottant_leve_typeerror(self):
+        with pytest.raises(TypeError):
             factorielle(3.5)
